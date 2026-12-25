@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Karkas Landing Kit — Современный шаблон лендинга</title>
+  <meta name="description" content="Адаптивный высококонверсионный лендинг с анимациями, SEO-базой и отправкой заявок в Telegram." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav container">
+    <a class="brand" href="#"><span>K</span> Karkas Kit</a>
+    <nav class="nav-links">
+      <a href="#features">Преимущества</a>
+      <a href="#cases">Результаты</a>
+      <a href="#lead" class="btn btn-sm">Оставить заявку</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="badge">Landing Kit · HTML / CSS / JS</div>
+      <h1>Лендинг, который <span>выглядит дорого</span> и приводит заявки</h1>
+      <p class="lead">
+        Чистая вёрстка без тяжёлых фреймворков, мгновенная загрузка, SEO-мета,
+        адаптив под все экраны и готовая форма заявки в Telegram.
+      </p>
+      <div class="hero-actions">
+        <a href="#lead" class="btn">Обсудить проект</a>
+        <a href="#features" class="btn btn-ghost">Смотреть возможности</a>
+      </div>
+      <div class="metrics">
+        <div><strong>99/100</strong><span>Lighthouse</span></div>
+        <div><strong>&lt; 0.6s</strong><span>Загрузка</span></div>
+        <div><strong>5 дней</strong><span>До запуска</span></div>
+      </div>
+    </section>
+
+    <section id="features" class="section container">
+      <h2>Что внутри шаблона</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Дизайн-система</h3>
+          <p>CSS-переменные, единая типографика, акценты и плавные hover-анимации.</p>
+        </article>
+        <article class="card">
+          <h3>Адаптивность</h3>
+          <p>Идеально смотрится на смартфонах, планшетах, ноутбуках и 4K-мониторах.</p>
+        </article>
+        <article class="card">
+          <h3>Заявки в Telegram</h3>
+          <p>Готовый JS-обработчик формы с валидацией и отправкой через Bot API или webhook.</p>
+        </article>
+        <article class="card">
+          <h3>SEO и аналитика</h3>
+          <p>OpenGraph-разметка, семантический HTML5 и места под счётчики конверсий.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="cases" class="section container">
+      <div class="cta-band">
+        <div>
+          <h2>Нужен такой сайт под ваш бизнес?</h2>
+          <p>Адаптирую структуру, тексты и визуал под вашу нишу с запуском под ключ.</p>
+        </div>
+        <a href="https://t.me/ne_dosyp" class="btn">Написать в Telegram</a>
+      </div>
+    </section>
+
+    <section id="lead" class="section container">
+      <div class="form-card">
+        <h2>Демо-форма заявки</h2>
+        <form id="leadForm">
+          <input type="text" name="name" placeholder="Ваше имя" required />
+          <input type="text" name="contact" placeholder="Telegram или телефон" required />
+          <textarea name="message" rows="3" placeholder="Коротко о задаче"></textarea>
+          <button type="submit" class="btn">Отправить заявку</button>
+          <p id="formStatus" class="status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <span>© 2026 Karkas · <a href="https://karkas-dev.github.io">karkas-dev.github.io</a></span>
+    <a href="https://t.me/ne_dosyp">@ne_dosyp</a>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
