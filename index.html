@@ -3,90 +3,237 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Karkas Landing Kit — Современный шаблон лендинга</title>
-  <meta name="description" content="Адаптивный высококонверсионный лендинг с анимациями, SEO-базой и отправкой заявок в Telegram." />
+  <title>Karkas Landing Kit — Архитектурный шаблон лендинга под запуск</title>
+  <meta name="description" content="Тёмный бруталистский шаблон продающего лендинга: Unbounded + Onest, анимации, калькулятор стоимости, FAQ и заявки в Telegram." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Onest:wght@400;500;600;700&family=Unbounded:wght@500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="nav container">
-    <a class="brand" href="#"><span>K</span> Karkas Kit</a>
-    <nav class="nav-links">
-      <a href="#features">Преимущества</a>
-      <a href="#cases">Результаты</a>
-      <a href="#lead" class="btn btn-sm">Оставить заявку</a>
-    </nav>
+  <div class="progress"><span id="progressBar"></span></div>
+  <div class="glow" id="cursorGlow"></div>
+
+  <header class="nav" id="nav">
+    <div class="wrap nav__inner">
+      <a href="#top" class="logo">
+        <span class="logo__mark">K</span>
+        <span class="logo__name">Karkas Kit</span>
+      </a>
+      <nav class="nav__links">
+        <a href="#showcase">Решения</a>
+        <a href="#calculator">Оценка</a>
+        <a href="#process">Этапы</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a href="#brief" class="btn btn--sm">Обсудить проект</a>
+    </div>
   </header>
 
-  <main>
-    <section class="hero container">
-      <div class="badge">Landing Kit · HTML / CSS / JS</div>
-      <h1>Лендинг, который <span>выглядит дорого</span> и приводит заявки</h1>
-      <p class="lead">
-        Чистая вёрстка без тяжёлых фреймворков, мгновенная загрузка, SEO-мета,
-        адаптив под все экраны и готовая форма заявки в Telegram.
-      </p>
-      <div class="hero-actions">
-        <a href="#lead" class="btn">Обсудить проект</a>
-        <a href="#features" class="btn btn-ghost">Смотреть возможности</a>
-      </div>
-      <div class="metrics">
-        <div><strong>99/100</strong><span>Lighthouse</span></div>
-        <div><strong>&lt; 0.6s</strong><span>Загрузка</span></div>
-        <div><strong>5 дней</strong><span>До запуска</span></div>
-      </div>
-    </section>
-
-    <section id="features" class="section container">
-      <h2>Что внутри шаблона</h2>
-      <div class="grid">
-        <article class="card">
-          <h3>Дизайн-система</h3>
-          <p>CSS-переменные, единая типографика, акценты и плавные hover-анимации.</p>
-        </article>
-        <article class="card">
-          <h3>Адаптивность</h3>
-          <p>Идеально смотрится на смартфонах, планшетах, ноутбуках и 4K-мониторах.</p>
-        </article>
-        <article class="card">
-          <h3>Заявки в Telegram</h3>
-          <p>Готовый JS-обработчик формы с валидацией и отправкой через Bot API или webhook.</p>
-        </article>
-        <article class="card">
-          <h3>SEO и аналитика</h3>
-          <p>OpenGraph-разметка, семантический HTML5 и места под счётчики конверсий.</p>
-        </article>
-      </div>
-    </section>
-
-    <section id="cases" class="section container">
-      <div class="cta-band">
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__grid"></div>
+      <div class="wrap hero__layout">
         <div>
-          <h2>Нужен такой сайт под ваш бизнес?</h2>
-          <p>Адаптирую структуру, тексты и визуал под вашу нишу с запуском под ключ.</p>
+          <div class="status">
+            <span class="status__dot"></span>
+            <span>LANDING KIT · v2.0 · ГОТОВ К ЗАПУСКУ</span>
+          </div>
+          <h1 class="hero__title">
+            Запускаю<br />
+            <span class="hero__accent" id="rotator">продающие сайты</span><br />
+            с характером
+          </h1>
+          <p class="hero__lead">
+            Эталонный шаблон лендинга в эстетике студии Karkas: резкая геометрия,
+            типографика Unbounded + Onest, калькулятор бюджета, кейсы, FAQ и форма
+            мгновенной отправки брифа в Telegram.
+          </p>
+          <div class="hero__actions">
+            <a href="#brief" class="btn">Запустить под себя <span>→</span></a>
+            <a href="#calculator" class="btn btn--ghost">Посчитать бюджет</a>
+          </div>
+          <div class="hero__stats">
+            <div><strong>99/100</strong><span>Lighthouse</span></div>
+            <div><strong>0.4 сек</strong><span>First Paint</span></div>
+            <div><strong>5–7 дн</strong><span>Срок запуска</span></div>
+          </div>
         </div>
-        <a href="https://t.me/ne_dosyp" class="btn">Написать в Telegram</a>
+        <div class="hero__visual reveal">
+          <div class="frame">
+            <img src="assets/hero.webp" alt="Архитектура цифровых продуктов Karkas" />
+            <div class="frame__meta">
+              <span>FIG. 01</span>
+              <span>OBSIDIAN / EMBER</span>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section id="lead" class="section container">
-      <div class="form-card">
-        <h2>Демо-форма заявки</h2>
-        <form id="leadForm">
-          <input type="text" name="name" placeholder="Ваше имя" required />
-          <input type="text" name="contact" placeholder="Telegram или телефон" required />
-          <textarea name="message" rows="3" placeholder="Коротко о задаче"></textarea>
-          <button type="submit" class="btn">Отправить заявку</button>
-          <p id="formStatus" class="status" role="status"></p>
+    <!-- SHOWCASE -->
+    <section id="showcase" class="section">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="kicker">01 / ВОЗМОЖНОСТИ</span>
+          <h2>Секции, собранные под конверсию</h2>
+        </div>
+        <div class="showcase-grid">
+          <article class="sc-card reveal">
+            <div class="sc-card__img"><img src="assets/showcase.webp" alt="Дизайн и структура" /></div>
+            <div class="sc-card__body">
+              <span class="mono">01 · ARCHITECTURE</span>
+              <h3>Выразительная подача</h3>
+              <p>Контраст матового обсидиана и одного акцента #FF7A2F удерживает внимание без визуального шума.</p>
+            </div>
+          </article>
+          <article class="sc-card reveal">
+            <div class="sc-card__img"><img src="assets/analytics.webp" alt="Аналитика и конверсия" /></div>
+            <div class="sc-card__body">
+              <span class="mono">02 · CONVERSION</span>
+              <h3>Калькулятор и аналитика</h3>
+              <p>Интерактивный расчёт стоимости повышает вовлечённость и сразу квалифицирует заявку.</p>
+            </div>
+          </article>
+          <article class="sc-card reveal">
+            <div class="sc-card__img"><img src="assets/ai.webp" alt="Автоматизация заявок" /></div>
+            <div class="sc-card__body">
+              <span class="mono">03 · INTEGRATION</span>
+              <h3>Связка с Telegram и CRM</h3>
+              <p>Бриф улетает напрямую в Telegram-бот или webhook — без потери лидов и лишних плагинов.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE CALCULATOR -->
+    <section id="calculator" class="section section--alt">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="kicker">02 / ОЦЕНКА</span>
+          <h2>Интерактивный калькулятор проекта</h2>
+        </div>
+        <div class="calc reveal">
+          <div class="calc__controls">
+            <div class="calc__group">
+              <span class="mono">ТИП ПРОДУКТА</span>
+              <div class="seg" id="typeSeg">
+                <button class="seg__btn active" data-price="30000" data-days="5" data-label="Лендинг под запуск">Лендинг</button>
+                <button class="seg__btn" data-price="60000" data-days="14" data-label="Веб-приложение / CRM">Веб-сервис</button>
+                <button class="seg__btn" data-price="20000" data-days="3" data-label="Telegram-бот">Telegram-бот</button>
+                <button class="seg__btn" data-price="35000" data-days="6" data-label="AI-ассистент / RAG">AI-ассистент</button>
+              </div>
+            </div>
+            <div class="calc__group">
+              <span class="mono">ДОПОЛНИТЕЛЬНО</span>
+              <div class="checks">
+                <label class="check"><input type="checkbox" data-price="12000" data-days="2" data-label="Копирайтинг и структура" /><span>Копирайтинг и структура (+12 000 ₽)</span></label>
+                <label class="check"><input type="checkbox" data-price="15000" data-days="3" data-label="Сложные анимации" /><span>Кастомные анимации (+15 000 ₽)</span></label>
+                <label class="check"><input type="checkbox" data-price="10000" data-days="2" data-label="Интеграция с Telegram/CRM" checked /><span>Интеграция с Telegram / CRM (+10 000 ₽)</span></label>
+                <label class="check"><input type="checkbox" data-price="8000" data-days="1" data-label="SEO-база и аналитика" checked /><span>SEO-база и метрика (+8 000 ₽)</span></label>
+              </div>
+            </div>
+          </div>
+          <div class="calc__result">
+            <span class="mono">ОРИЕНТИРОВОЧНО</span>
+            <div class="calc__price" id="calcPrice">48 000 ₽</div>
+            <div class="calc__days">Срок запуска: <strong id="calcDays">8 дней</strong></div>
+            <p class="calc__note">Точная смета фиксируется после короткого обсуждения задачи в Telegram.</p>
+            <button type="button" class="btn btn--full" id="applyCalc">Подставить в бриф ↓</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section id="process" class="section">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="kicker">03 / ПРОЦЕСС</span>
+          <h2>От идеи до релиза за 4 шага</h2>
+        </div>
+        <div class="steps">
+          <div class="step reveal"><span class="mono">01</span><h3>Бриф</h3><p>15–30 минут в Telegram: разбираем задачу, аудиторию и желаемые сроки.</p></div>
+          <div class="step reveal"><span class="mono">02</span><h3>План</h3><p>Фиксирую структуру, сроки и стоимость до старта разработки.</p></div>
+          <div class="step reveal"><span class="mono">03</span><h3>Сборка</h3><p>Показываю промежуточные этапы на живой ссылке каждые 1–2 дня.</p></div>
+          <div class="step reveal"><span class="mono">04</span><h3>Запуск</h3><p>Публикую проект, передаю код и остаюсь на связи 30 дней по гарантии.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section section--alt">
+      <div class="wrap faq-wrap">
+        <div class="sec-head reveal">
+          <span class="kicker">04 / FAQ</span>
+          <h2>Частые вопросы</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item reveal" open>
+            <summary>Можно ли адаптировать шаблон под мой бренд?</summary>
+            <p>Да. Все цвета, шрифты, сетка и отступы вынесены в CSS-переменные `:root` — ребрендинг занимает минуты.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary>Как подключить реальную отправку заявок в Telegram?</summary>
+            <p>В `app.js` оставлен чистый хук `sendLead(payload)`. Укажите URL вашего бота / Cloudflare Worker / FastAPI endpoint.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary>Нужна ли сборка (Webpack / Vite)?</summary>
+            <p>Нет. Чистый HTML5, CSS3 и ES-модуль JS — проект открывается сразу и деплоится на GitHub Pages за секунды.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- BRIEF -->
+    <section id="brief" class="section">
+      <div class="wrap brief">
+        <div class="brief__info reveal">
+          <span class="kicker">05 / КОНТАКТ</span>
+          <h2>Готовы запустить проект?</h2>
+          <p>Заполните короткий бриф — заявка сформируется автоматически, можно скопировать её одним кликом и отправить в Telegram <strong>@ne_dosyp</strong>.</p>
+          <div class="brief__links">
+            <a href="https://t.me/ne_dosyp" target="_blank" rel="noopener" class="btn btn--ghost">Открыть Telegram ↗</a>
+            <a href="https://karkas-dev.github.io" target="_blank" rel="noopener" class="btn btn--ghost">Сайт Karkas ↗</a>
+          </div>
+        </div>
+        <form class="brief__form reveal" id="leadForm">
+          <div class="field">
+            <label for="fName">ИМЯ</label>
+            <input id="fName" name="name" type="text" placeholder="Алексей" required />
+          </div>
+          <div class="field">
+            <label for="fContact">TELEGRAM ИЛИ ТЕЛЕФОН</label>
+            <input id="fContact" name="contact" type="text" placeholder="@username" required />
+          </div>
+          <div class="field">
+            <label for="fMsg">ЗАДАЧА И ПОЖЕЛАНИЯ</label>
+            <textarea id="fMsg" name="message" rows="4" placeholder="Опишите проект в 2–3 предложениях..."></textarea>
+          </div>
+          <div class="brief__actions">
+            <button type="submit" class="btn">Отправить заявку</button>
+            <button type="button" class="btn btn--ghost" id="copyBrief">Копировать бриф</button>
+          </div>
+          <div class="form-status" id="formStatus" role="status"></div>
         </form>
       </div>
     </section>
   </main>
 
-  <footer class="container footer">
-    <span>© 2026 Karkas · <a href="https://karkas-dev.github.io">karkas-dev.github.io</a></span>
-    <a href="https://t.me/ne_dosyp">@ne_dosyp</a>
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <span>© 2026 Karkas · Digital Craft</span>
+      <div class="footer__links">
+        <a href="https://github.com/karkas-dev">GitHub</a>
+        <a href="https://karkas-dev.github.io">Website</a>
+        <a href="https://t.me/ne_dosyp">Telegram</a>
+      </div>
+    </div>
   </footer>
 
+  <div class="toast" id="toast">Готово</div>
   <script src="app.js"></script>
 </body>
 </html>
